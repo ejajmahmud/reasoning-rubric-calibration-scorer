@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reasoning-rubric-calibration-scorer"
+version = "0.1.0"
+description = "Evaluates discrete rubric scoring outputs against golden calibration sets using weighted quadratic kappa, confusion matrices, and threshold drift alerts"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+reasoning-rubric-calibration-scorer = "reasoning_rubric_calibration_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reasoning_rubric_calibration_scorer*"]
